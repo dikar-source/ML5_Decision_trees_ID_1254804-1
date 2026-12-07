@@ -1,0 +1,13 @@
+*.zip
+*.tar.gz
+*.json
+*.csv
+*.parquet
+*.pkl
+*.h5
+venv/
+.venv/
+uller/
+__pycache__/
+.ipynb_checkpoints/
+*:Zone.Identifier
